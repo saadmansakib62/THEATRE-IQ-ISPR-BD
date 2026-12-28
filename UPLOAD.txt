@@ -1,0 +1,16 @@
+THEATRE-IQ | Web edition
+
+Extract the ZIP on your computer. The site is self-contained in index.html.
+Use the static files only. Existing records, database files, attachments and login settings belong to the local application.
+
+GitHub Pages
+1. Use a repository you control. Choose a new repository or an empty publishing directory to avoid replacing another site.
+2. In Add file, Upload files, add index.html and .nojekyll in the publishing folder. Commit the files. The empty .nojekyll file tells Pages to skip Jekyll.
+3. Open repository Settings, Pages. Under Build and deployment choose Deploy from a branch. Choose the branch you used and / (root) or /docs to match the files. Save.
+4. Use Visit site on the Pages screen when deployment finishes. Check who can view the published site. Its visibility may differ from the repository.
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+Other web servers
+Copy index.html to the site's web directory and open its HTTPS address. For a local preview, run python -m http.server 8080 --bind 127.0.0.1 from the extracted folder and visit http://127.0.0.1:8080/.
+
+This file shows the packaged information. Trial edits clear on reload. Export the entries you want to keep. Use the Node application for live feeds, shared storage and review history.
